@@ -16,6 +16,11 @@ class TestStringMethods(unittest.TestCase):
         sting = transform.to_capitalize("HELLO")
         self.assertEqual(sting, "Hello")
 
+    def test_empty_string(self):
+        self.assertEqual(transform.to_upper_case(""), "")
+        self.assertEqual(transform.to_lower_case(""), "")
+        self.assertEqual(transform.to_capitalize(""), "")
+
 
 if __name__ == '__main__':
     unittest.main()
